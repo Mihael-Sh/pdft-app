@@ -1,0 +1,85 @@
+:root {
+    --pozadina: #f3ece6;
+    --kartica: #faf6f2;
+    --tekst: #2e2321;
+    --rub: #c3a995;
+    --akcent: #593d3b;
+    --akcent-tekst: #f3ece6;
+    --hover: #6f5e53;
+    --fokus: #ab947e;
+}
+
+:root[data-tema="tamna"] {
+    --pozadina: #2b2120;
+    --kartica: #664f4c;
+    --tekst: #f1e8e1;
+    --rub: #6f5e53;
+    --akcent: #c3a995;
+    --akcent-tekst: #2b2120;
+    --hover: #ab947e;
+    --fokus: #8a7968;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: var(--pozadina);
+    color: var(--tekst);
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid var(--rub);
+    border-radius: 6px;
+    background: var(--kartica);
+    color: var(--tekst);
+}
+
+input:focus {
+    outline: 2px solid var(--fokus);
+    border-color: var(--fokus);
+}
+
+input[type="number"] {
+    width: 60px;
+}
+
+button {
+    padding: 8px 14px;
+    border: 1px solid var(--akcent);
+    border-radius: 6px;
+    background: var(--akcent);
+    color: var(--akcent-tekst);
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--hover);
+    border-color: var(--hover);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: var(--kartica);
+    border: 1px solid var(--rub);
+    border-radius: 8px;
+}
